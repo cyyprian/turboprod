@@ -1,0 +1,18 @@
+{
+  "name": "turboprod",
+  "owner": {
+    "name": "cyyprian"
+  },
+  "metadata": {
+    "description": "AI-driven development that transforms concepts into production-ready solutions, from initial vision to successful delivery",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "turboprod",
+      "source": "./plugins/turboprod",
+      "description": "Turboprod skills for Claude Code",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "turboprod",
+  "version": "0.1.0",
+  "description": "Turboprod skills for Claude Code",
+  "author": {
+    "name": "cyyprian"
+  },
+  "repository": "https://github.com/cyyprian/turboprod"
+}
