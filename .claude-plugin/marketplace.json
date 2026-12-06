@@ -13,6 +13,12 @@
       "source": "./plugins/turboprod",
       "description": "Turboprod skills for Claude Code",
       "version": "0.1.0"
+    },
+    {
+      "name": "issue",
+      "source": "./plugins/issue",
+      "description": "Coordinator/worker flow on GitHub issues: /issue:new plans and dispatches, /issue:work executes one task",
+      "version": "0.1.0"
     }
   ]
 }

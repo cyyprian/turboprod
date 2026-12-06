@@ -1,0 +1,9 @@
+{
+  "name": "issue",
+  "version": "0.1.0",
+  "description": "Coordinator/worker flow on GitHub issues: /issue:new plans and dispatches, /issue:work executes one task in its own worktree",
+  "author": {
+    "name": "cyyprian"
+  },
+  "repository": "https://github.com/cyyprian/turboprod"
+}
